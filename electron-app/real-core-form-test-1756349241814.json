@@ -1,0 +1,60 @@
+{
+  "timestamp": "2025-08-28T02:47:10.605Z",
+  "aiTest": {
+    "success": true,
+    "steps": [
+      {
+        "field": "email",
+        "preference": "ai",
+        "actualExecution": "AI Selector Intelligence",
+        "duration": 56,
+        "success": true
+      },
+      {
+        "field": "password",
+        "preference": "ai",
+        "actualExecution": "AI Selector Intelligence",
+        "duration": 25,
+        "success": true
+      }
+    ],
+    "aiUsageCount": 2,
+    "snippetUsageCount": 0,
+    "errors": [],
+    "duration": 4675
+  },
+  "snippetTest": {
+    "success": false,
+    "steps": [
+      {
+        "field": "email",
+        "preference": "snippet",
+        "actualExecution": "Snippet",
+        "duration": 0,
+        "success": false
+      },
+      {
+        "field": "password",
+        "preference": "snippet",
+        "actualExecution": "Snippet",
+        "duration": 0,
+        "success": false
+      }
+    ],
+    "aiUsageCount": 0,
+    "snippetUsageCount": 0,
+    "errors": [
+      "Email field failed",
+      "Password field failed"
+    ],
+    "duration": 4514
+  },
+  "comparison": {
+    "aiActuallyUsedAI": 2,
+    "snippetActuallyUsedSnippets": 0,
+    "aiSuccess": true,
+    "snippetSuccess": false,
+    "fasterMethod": "Snippet",
+    "timeDifference": 161
+  }
+}

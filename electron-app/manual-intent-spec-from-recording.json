@@ -1,0 +1,81 @@
+{
+  "name": "Zoho Login Flow from Recording",
+  "description": "Login flow extracted from your actual recording",
+  "url": "https://accounts.zoho.com/signin?servicename=ZohoInventory&signupurl=https://www.zoho.com/us/inventory/signup/index.html",
+  "params": [
+    "LOGIN_ID",
+    "PASSWORD"
+  ],
+  "environment": {
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    }
+  },
+  "steps": [
+    {
+      "name": "Navigate to Zoho Login",
+      "ai_instruction": "Navigate to the Zoho Inventory login page",
+      "snippet": "await page.goto('https://accounts.zoho.com/signin?servicename=ZohoInventory&signupurl=https://www.zoho.com/us/inventory/signup/index.html');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "selectors": [],
+      "successCriteria": {
+        "type": "navigation",
+        "urlPattern": "accounts.zoho.com"
+      }
+    },
+    {
+      "name": "Enter Login Email",
+      "ai_instruction": "Enter the login email {{LOGIN_ID}} into the login field",
+      "snippet": "await page.fill('#login_id', '{{LOGIN_ID}}');",
+      "prefer": "snippet", 
+      "fallback": "ai",
+      "selectors": [
+        "#login_id",
+        "[name='LOGIN_ID']",
+        "input[type='text']"
+      ],
+      "value": "{{LOGIN_ID}}",
+      "successCriteria": {
+        "type": "element_has_value",
+        "selector": "#login_id",
+        "expectedValue": "{{LOGIN_ID}}"
+      }
+    },
+    {
+      "name": "Enter Password",
+      "ai_instruction": "Enter the password {{PASSWORD}} into the password field",
+      "snippet": "await page.fill('#password', '{{PASSWORD}}');",
+      "prefer": "snippet",
+      "fallback": "ai", 
+      "selectors": [
+        "#password",
+        "[name='password']", 
+        "input[type='password']"
+      ],
+      "value": "{{PASSWORD}}",
+      "successCriteria": {
+        "type": "element_has_value",
+        "selector": "#password",
+        "expectedValue": "{{PASSWORD}}"
+      }
+    },
+    {
+      "name": "Click Next Button",
+      "ai_instruction": "Click the Next button to proceed with login",
+      "snippet": "await page.click('#nextbtn, [type=\"submit\"], button:has-text(\"Next\")');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "selectors": [
+        "#nextbtn",
+        "[type='submit']",
+        "button:has-text('Next')"
+      ],
+      "successCriteria": {
+        "type": "navigation",
+        "description": "Should navigate to next step or dashboard"
+      }
+    }
+  ]
+}

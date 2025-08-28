@@ -1,0 +1,371 @@
+{
+  "name": "Zoho Inventory Sign In",
+  "description": "Automated sign-in to Zoho Inventory using email and password credentials",
+  "url": "https://accounts.zoho.com/signin?servicename=ZohoInventory&signupurl=https://www.zoho.com/us/inventory/signup/index.html",
+  "params": [
+    "LOGIN_ID",
+    "PASSWORD"
+  ],
+  "environment": {
+    "viewport": {
+      "width": 1920,
+      "height": 1080
+    },
+    "userAgent": "",
+    "cookies": false,
+    "localStorage": false
+  },
+  "skipNavigationStates": [
+    "authenticated",
+    "dashboard"
+  ],
+  "steps": [
+    {
+      "name": "Navigate to Zoho Inventory Sign In",
+      "ai_instruction": "Navigate to the Zoho Inventory sign-in page",
+      "snippet": "await page.goto('https://accounts.zoho.com/signin?servicename=ZohoInventory&signupurl=https://www.zoho.com/us/inventory/signup/index.html');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "selectors": [],
+      "preFlightChecks": [],
+      "skipConditions": [
+        {
+          "type": "url_match",
+          "value": "inventory.zoho.com/app",
+          "skipReason": "Already logged into Zoho Inventory"
+        },
+        {
+          "type": "element_exists",
+          "value": ".user-menu, #logout-btn, [data-test='user-menu']",
+          "skipReason": "User menu visible - already authenticated"
+        }
+      ],
+      "waitBefore": {
+        "type": "time",
+        "condition": "500",
+        "timeout": 500
+      },
+      "waitAfter": {
+        "type": "element",
+        "condition": "#login_id, [name='login_id'], input[type='email']",
+        "timeout": 10000
+      },
+      "validation": {
+        "type": "url",
+        "expected": "accounts.zoho.com/signin",
+        "screenshot": true,
+        "continueOnFailure": false
+      },
+      "errorHandling": {
+        "retry": 3,
+        "retryDelay": 2000,
+        "skipOnError": false,
+        "alternativeAction": "refresh_and_retry",
+        "fallbackSelectors": []
+      },
+      "performance": {
+        "expectedDuration": 3000,
+        "maxDuration": 15000,
+        "fallbackToAI": true
+      }
+    },
+    {
+      "name": "Enter Email Address",
+      "ai_instruction": "Enter the email address in the login field",
+      "snippet": "await page.fill('#login_id', '{{LOGIN_ID}}');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "selectors": [
+        "#login_id",
+        "[name='login_id']",
+        "input[type='email']",
+        "[placeholder*='email']",
+        "[aria-label*='email']",
+        ".email-input",
+        "input[autocomplete='username']",
+        "//input[@id='login_id' or @name='login_id' or @type='email']"
+      ],
+      "value": "{{LOGIN_ID}}",
+      "preFlightChecks": [
+        {
+          "selector": "#login_id",
+          "required": true,
+          "alternativeSelectors": [
+            "[name='login_id']",
+            "input[type='email']",
+            "[placeholder*='email']"
+          ],
+          "waitFor": "visible",
+          "timeout": 5000
+        }
+      ],
+      "skipConditions": [],
+      "waitBefore": {
+        "type": "element",
+        "condition": "#login_id:visible",
+        "timeout": 5000
+      },
+      "waitAfter": {
+        "type": "element",
+        "condition": "#login_id[value]",
+        "timeout": 2000
+      },
+      "validation": {
+        "type": "element",
+        "expected": "#login_id[value='{{LOGIN_ID}}']",
+        "screenshot": false,
+        "continueOnFailure": false
+      },
+      "errorHandling": {
+        "retry": 3,
+        "retryDelay": 1000,
+        "skipOnError": false,
+        "alternativeAction": "clear_and_retry",
+        "fallbackSelectors": [
+          "[name='login_id']",
+          "input[type='email']",
+          "[placeholder*='email']"
+        ]
+      },
+      "performance": {
+        "expectedDuration": 1000,
+        "maxDuration": 5000,
+        "fallbackToAI": true
+      }
+    },
+    {
+      "name": "Enter Password",
+      "ai_instruction": "Enter the password in the password field",
+      "snippet": "await page.fill('#password', '{{PASSWORD}}');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "selectors": [
+        "#password",
+        "[name='password']",
+        "input[type='password']",
+        "[placeholder*='password']",
+        "[aria-label*='password']",
+        ".password-input",
+        "input[autocomplete='current-password']",
+        "//input[@id='password' or @name='password' or @type='password']"
+      ],
+      "value": "{{PASSWORD}}",
+      "preFlightChecks": [
+        {
+          "selector": "#password",
+          "required": true,
+          "alternativeSelectors": [
+            "[name='password']",
+            "input[type='password']",
+            "[placeholder*='password']"
+          ],
+          "waitFor": "visible",
+          "timeout": 5000
+        }
+      ],
+      "skipConditions": [],
+      "waitBefore": {
+        "type": "element",
+        "condition": "#password:visible",
+        "timeout": 5000
+      },
+      "waitAfter": {
+        "type": "element",
+        "condition": "#password[value]",
+        "timeout": 2000
+      },
+      "validation": {
+        "type": "element",
+        "expected": "#password[type='password'][value]",
+        "screenshot": false,
+        "continueOnFailure": false
+      },
+      "errorHandling": {
+        "retry": 3,
+        "retryDelay": 1000,
+        "skipOnError": false,
+        "alternativeAction": "clear_and_retry",
+        "fallbackSelectors": [
+          "[name='password']",
+          "input[type='password']",
+          "[placeholder*='password']"
+        ]
+      },
+      "performance": {
+        "expectedDuration": 1000,
+        "maxDuration": 5000,
+        "fallbackToAI": true
+      }
+    },
+    {
+      "name": "Click Sign In Button",
+      "ai_instruction": "Click the sign in or login button to submit the credentials",
+      "snippet": "await page.click('#nextbtn');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "selectors": [
+        "#nextbtn",
+        "[name='nextbtn']",
+        "button[type='submit']",
+        "[value*='Sign in']",
+        "[value*='Login']",
+        "text=Sign in",
+        "text=Login",
+        "[aria-label*='sign in']",
+        ".signin-btn",
+        ".login-btn",
+        "//button[contains(text(), 'Sign') or contains(text(), 'Login') or @id='nextbtn']"
+      ],
+      "preFlightChecks": [
+        {
+          "selector": "#nextbtn",
+          "required": true,
+          "alternativeSelectors": [
+            "button[type='submit']",
+            "[value*='Sign in']",
+            "text=Sign in"
+          ],
+          "waitFor": "visible",
+          "timeout": 5000
+        }
+      ],
+      "skipConditions": [],
+      "waitBefore": {
+        "type": "element",
+        "condition": "#nextbtn:visible:enabled",
+        "timeout": 5000
+      },
+      "waitAfter": {
+        "type": "network",
+        "condition": "navigation_or_xhr",
+        "timeout": 10000
+      },
+      "validation": {
+        "type": "url",
+        "expected": "inventory.zoho.com|dashboard|app",
+        "screenshot": true,
+        "continueOnFailure": false
+      },
+      "errorHandling": {
+        "retry": 3,
+        "retryDelay": 2000,
+        "skipOnError": false,
+        "alternativeAction": "refresh_and_retry",
+        "fallbackSelectors": [
+          "button[type='submit']",
+          "[value*='Sign in']",
+          "text=Sign in",
+          "[aria-label*='sign in']"
+        ]
+      },
+      "performance": {
+        "expectedDuration": 5000,
+        "maxDuration": 15000,
+        "fallbackToAI": true
+      }
+    },
+    {
+      "name": "Verify Successful Login",
+      "ai_instruction": "Verify that login was successful by checking for dashboard or user menu elements",
+      "snippet": "await page.waitForSelector('.user-menu, #logout-btn, [data-test=\"user-menu\"]', {timeout: 10000});",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "selectors": [
+        ".user-menu",
+        "#logout-btn",
+        "[data-test='user-menu']",
+        ".dashboard",
+        "[aria-label*='user menu']",
+        ".profile-menu",
+        "[href*='logout']",
+        "//div[contains(@class, 'user') or contains(@class, 'profile') or contains(@class, 'menu')]"
+      ],
+      "preFlightChecks": [],
+      "skipConditions": [],
+      "waitBefore": {
+        "type": "network",
+        "condition": "idle",
+        "timeout": 5000
+      },
+      "waitAfter": {
+        "type": "element",
+        "condition": ".user-menu:visible",
+        "timeout": 10000
+      },
+      "validation": {
+        "type": "element",
+        "expected": ".user-menu, #logout-btn, [data-test='user-menu']",
+        "screenshot": true,
+        "continueOnFailure": false
+      },
+      "errorHandling": {
+        "retry": 2,
+        "retryDelay": 3000,
+        "skipOnError": false,
+        "alternativeAction": "check_url_for_success",
+        "fallbackSelectors": [
+          ".dashboard",
+          "[aria-label*='user menu']",
+          ".profile-menu",
+          "[href*='logout']"
+        ]
+      },
+      "performance": {
+        "expectedDuration": 3000,
+        "maxDuration": 15000,
+        "fallbackToAI": true
+      }
+    }
+  ],
+  "preferences": {
+    "dynamic_elements": "ai",
+    "simple_steps": "snippet",
+    "form_interactions": "snippet",
+    "validation": "ai"
+  },
+  "screenshotValidation": {
+    "enabled": true,
+    "threshold": 80,
+    "checkpoints": [
+      "after-login",
+      "final"
+    ],
+    "ignoreRegions": [
+      ".timestamp",
+      ".dynamic-content",
+      ".loading-spinner"
+    ],
+    "compareMode": "structural"
+  },
+  "validations": [
+    {
+      "step": "after-login",
+      "check": "url",
+      "expected": "inventory.zoho.com"
+    },
+    {
+      "step": "final",
+      "check": "element",
+      "expected": ".user-menu, #logout-btn"
+    }
+  ],
+  "errorRecovery": {
+    "strategies": [
+      "retry",
+      "refresh",
+      "restart"
+    ],
+    "maxAttempts": 3,
+    "fallbackToManual": false
+  },
+  "performance": {
+    "totalExpectedDuration": 27665,
+    "criticalPath": [
+      "Navigate to Zoho Inventory Sign In",
+      "Enter Email Address",
+      "Enter Password",
+      "Click Sign In Button"
+    ],
+    "slowStepThreshold": 10000
+  }
+}

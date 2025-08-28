@@ -1,0 +1,12 @@
+{
+  "name": "recording-1756343898875.json Interaction Flow",
+  "description": "Automated flow with 0 steps including: . This flow captures user interactions and provides both AI-guided and snippet-based execution paths.",
+  "url": "https://example.com",
+  "params": [],
+  "steps": [],
+  "preferences": {
+    "dynamic_elements": "snippet",
+    "simple_steps": "ai"
+  },
+  "recording_spec": "recording-1756343898875.json"
+}

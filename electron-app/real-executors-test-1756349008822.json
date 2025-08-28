@@ -1,0 +1,27 @@
+{
+  "timestamp": "2025-08-28T02:43:28.822Z",
+  "aiResult": {
+    "success": false,
+    "error": "magnitudeExecutor.execute is not a function",
+    "duration": 1,
+    "aiUsageCount": 0,
+    "snippetUsageCount": 0,
+    "executorType": "MagnitudeExecutor (AI)"
+  },
+  "snippetResult": {
+    "success": false,
+    "error": "playwrightExecutor.goto is not a function",
+    "duration": 712,
+    "aiUsageCount": 0,
+    "snippetUsageCount": 0,
+    "executorType": "PlaywrightExecutor (Snippet)"
+  },
+  "comparison": {
+    "actualAI": true,
+    "actualSnippets": true,
+    "fasterMethod": "AI (Magnitude)",
+    "timeDifference": 711,
+    "aiActualUsage": 0,
+    "snippetActualUsage": 0
+  }
+}

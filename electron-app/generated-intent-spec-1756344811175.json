@@ -1,0 +1,309 @@
+{
+  "name": "Enhanced Recording Flow",
+  "description": "Generated from rich recording with multiple selectors and DOM snapshots",
+  "url": "https://accounts.zoho.com/signin?servicename=ZohoInventory&signupurl=https://www.zoho.com/us/inventory/signup/index.html",
+  "params": [],
+  "steps": [
+    {
+      "name": "step_1_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_2_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_3_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_4_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_5_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_6_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_7_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_8_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_9_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_10_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_11_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_12_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_13_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_14_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_15_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_16_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_17_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_18_click",
+      "ai_instruction": "Click on the element located by selector \"undefined\"",
+      "snippet": "await page.click('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "click"
+    },
+    {
+      "name": "step_19_click",
+      "ai_instruction": "Click on the element located by selector \"undefined\"",
+      "snippet": "await page.click('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "click"
+    },
+    {
+      "name": "step_20_submit",
+      "ai_instruction": "Perform submit action on element with selector \"undefined\"",
+      "snippet": "await page.submit('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "submit"
+    },
+    {
+      "name": "step_21_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_22_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_23_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_24_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_25_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_26_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_27_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_28_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_29_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_30_input",
+      "ai_instruction": "Perform input action on element with selector \"undefined\"",
+      "snippet": "await page.input('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "input"
+    },
+    {
+      "name": "step_31_click",
+      "ai_instruction": "Click on the element located by selector \"undefined\"",
+      "snippet": "await page.click('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "click"
+    },
+    {
+      "name": "step_32_click",
+      "ai_instruction": "Click on the element located by selector \"undefined\"",
+      "snippet": "await page.click('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "click"
+    },
+    {
+      "name": "step_33_submit",
+      "ai_instruction": "Perform submit action on element with selector \"undefined\"",
+      "snippet": "await page.submit('undefined');",
+      "prefer": "snippet",
+      "fallback": "ai",
+      "value": "",
+      "action": "submit"
+    }
+  ],
+  "preferences": {
+    "dynamic_elements": "snippet",
+    "simple_steps": "snippet"
+  }
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "type": "request",
+    "url": "https://accounts.zoho.com/signin/v2/lookup/shane@source.shop",
+    "method": "POST",
+    "timestamp": 1756347323728
+  },
+  {
+    "type": "response",
+    "url": "https://accounts.zoho.com/signin/v2/lookup/shane@source.shop",
+    "status": 200,
+    "timestamp": 1756347323825
+  }
+]

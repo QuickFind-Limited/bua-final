@@ -1,0 +1,94 @@
+{
+  "aiResult": {
+    "name": "AI Preferred",
+    "startTime": 1756348232079,
+    "success": true,
+    "steps": [
+      {
+        "stepNumber": 1,
+        "name": "Navigate to Zoho Inventory Sign In",
+        "preference": "ai",
+        "duration": 2041,
+        "success": true
+      },
+      {
+        "stepNumber": 2,
+        "name": "Enter Email Address",
+        "preference": "ai",
+        "duration": 1244,
+        "success": true
+      },
+      {
+        "stepNumber": 3,
+        "name": "Enter Password",
+        "preference": "ai",
+        "duration": 1205,
+        "success": true
+      },
+      {
+        "stepNumber": 4,
+        "name": "Click Sign In Button",
+        "preference": "ai",
+        "duration": 1265,
+        "success": true
+      }
+    ],
+    "finalUrl": "https://accounts.zoho.com/signin?servicename=ZohoInventory&signupurl=https://www.zoho.com/us/inventory/signup/index.html",
+    "screenshots": [
+      "ai-preferred-step-1-1756348234401.png",
+      "ai-preferred-step-2-1756348235683.png",
+      "ai-preferred-step-3-1756348236899.png",
+      "ai-preferred-step-4-1756348238150.png"
+    ],
+    "duration": 6534
+  },
+  "snippetResult": {
+    "name": "Snippet Preferred",
+    "startTime": 1756348240617,
+    "success": true,
+    "steps": [
+      {
+        "stepNumber": 1,
+        "name": "Navigate to Zoho Inventory Sign In",
+        "preference": "snippet",
+        "duration": 2054,
+        "success": true
+      },
+      {
+        "stepNumber": 2,
+        "name": "Enter Email Address",
+        "preference": "snippet",
+        "duration": 1237,
+        "success": true
+      },
+      {
+        "stepNumber": 3,
+        "name": "Enter Password",
+        "preference": "snippet",
+        "duration": 1179,
+        "success": true
+      },
+      {
+        "stepNumber": 4,
+        "name": "Click Sign In Button",
+        "preference": "snippet",
+        "duration": 1270,
+        "success": true
+      }
+    ],
+    "finalUrl": "https://accounts.zoho.com/signin?servicename=ZohoInventory&signupurl=https://www.zoho.com/us/inventory/signup/index.html",
+    "screenshots": [
+      "snippet-preferred-step-1-1756348242947.png",
+      "snippet-preferred-step-2-1756348244199.png",
+      "snippet-preferred-step-3-1756348245417.png",
+      "snippet-preferred-step-4-1756348246649.png"
+    ],
+    "duration": 6506
+  },
+  "comparison": {
+    "fasterMethod": "Snippet",
+    "timeDiff": 28,
+    "aiStepsSuccess": 4,
+    "snippetStepsSuccess": 4
+  }
+}
